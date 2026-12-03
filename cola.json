@@ -1,14 +1,5 @@
 [
   {
-    "titulo": "Lexibook, K-Pop, mini cámara digital, recargable, DJKC78KPLXB",
-    "precio": "26,39€",
-    "desc": "COMPACTA PARA AVENTURAS – Mini cámara digital diseñada para niños en movimiento con un formato ligero y un práctico llavero. Fácil de llevar en excursiones y siempre lista para capturar momentos y descubrimientos favoritos.\nMODOS DE FOTO Y VIDEO – Captura fotos y videos con un dispositivo compacto que cuenta con una pantalla TN de 1 pulgada. Ideal para grabar momentos divertidos, revisar tomas y disfrutar de la creatividad diaria dondequiera que los niños viajen.\nOPCIONES DE ALMACENAMIENTO INTEGRADO – La memoria flash interna almacena hasta 500 fotos directamente en la cámara. Con ranura para tarjeta SD para aumentar la capacidad de almacenamiento (tarjeta no incluida), para guardar aún más fotos y videos favoritos.\nRECARGABLE Y CREATIVA – Alimentada por una batería recargable de 150 mAh con cable USB Tipo-C incluido. Los filtros de color ayudan a personalizar las imágenes, añadiendo diversión creativa extra a cada foto tomada.",
-    "url": "https://link.amazon/B0iyJN07Z?tag=lonecesitoya-21",
-    "categoria": "tecnologia",
-    "imagen": "https://m.media-amazon.com/images/I/61C4ouwlZfL._AC_SX679_.jpg",
-    "_cola_id": "1796309409252-b53nyjwnrlp"
-  },
-  {
     "titulo": "Amazon Kids Tablet 8 (última generación): pantalla HD de 8,7\", batería para todo el día, incluye 1 año de Kids+ con vídeos, apps, juegos y audiolibros, y una funda rígida fina (Gato arcoíris)",
     "precio": "229,00€",
     "desc": "Todo en uno: Amazon Kids Tablet, suscripción de 1 año a Kids+ y una funda protectora fina.\nUna tablet para jugar en serio: una tablet Android rápida con una pantalla nítida de alta resolución. Diseñada para aguantar años de juego y acompañarles mientras crecen.\n1 año de suscripción a Amazon Kids+ incluido: con audiolibros, vídeos, juegos y apps cuidadosamente seleccionados según su edad, pensado para que aprendan sobre la naturaleza, el espacio exterior, lenguajes de programación y lo que sea que les apasione este mes. La suscripción a Kids+ se renueva automáticamente según la tarifa aplicable. Puedes cancelarla en cualquier momento.\nAcceso a Google Play Store: a medida que cambian los intereses de los niños, sus padres pueden complementar las apps disponibles en Kids+ con apps adicionales de Google Play Store, incluidas apps populares como Minecraft y Roblox. Para ello, es necesario acceder a Google Play Store desde la tablet del niño.",
@@ -116,6 +107,18 @@
     "_publicado_en": [
       "facebook",
       "instagram"
+    ]
+  },
+  {
+    "titulo": "Lexibook, K-Pop, mini cámara digital, recargable, DJKC78KPLXB",
+    "precio": "26,39€",
+    "desc": "COMPACTA PARA AVENTURAS – Mini cámara digital diseñada para niños en movimiento con un formato ligero y un práctico llavero. Fácil de llevar en excursiones y siempre lista para capturar momentos y descubrimientos favoritos.\nMODOS DE FOTO Y VIDEO – Captura fotos y videos con un dispositivo compacto que cuenta con una pantalla TN de 1 pulgada. Ideal para grabar momentos divertidos, revisar tomas y disfrutar de la creatividad diaria dondequiera que los niños viajen.\nOPCIONES DE ALMACENAMIENTO INTEGRADO – La memoria flash interna almacena hasta 500 fotos directamente en la cámara. Con ranura para tarjeta SD para aumentar la capacidad de almacenamiento (tarjeta no incluida), para guardar aún más fotos y videos favoritos.\nRECARGABLE Y CREATIVA – Alimentada por una batería recargable de 150 mAh con cable USB Tipo-C incluido. Los filtros de color ayudan a personalizar las imágenes, añadiendo diversión creativa extra a cada foto tomada.",
+    "url": "https://link.amazon/B0iyJN07Z?tag=lonecesitoya-21",
+    "categoria": "tecnologia",
+    "imagen": "https://m.media-amazon.com/images/I/61C4ouwlZfL._AC_SX679_.jpg",
+    "_cola_id": "1796309409252-b53nyjwnrlp",
+    "_publicado_en": [
+      "telegram"
     ]
   }
 ]

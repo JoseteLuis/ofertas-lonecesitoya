@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Hugo, Sudadera, Logo Estampado",
+    "precio": "20,74€",
+    "desc": "Hugo Sudadera para niño, azul, 14 años",
+    "url": "https://link.amazon/B0arEa1jz?tag=lonecesitoya-21",
+    "imagen": "https://m.media-amazon.com/images/I/61xkMvl9xuL._AC_SX679_.jpg",
+    "categoria": "moda",
+    "fecha": "2026-12-24T13:59:46.607219",
+    "publicacion_id": "1798117165183-6fgmgi152kn"
+  },
+  {
     "titulo": "Timberland, Sudadera con Capucha, Niño",
     "precio": "37,37€",
     "desc": "80% algodón/20% poliéster polar sudadera con capucha, estampado en el frente.",
@@ -4643,13 +4653,5 @@
     "imagen": "https://m.media-amazon.com/images/I/6138IWGtvHL._AC_SX679_.jpg",
     "categoria": "tecnologia",
     "fecha": "2026-06-07T13:11:52.858135"
-  },
-  {
-    "titulo": "Amazon Fire TV Stick HD, con TV en directo gratuita, mando por voz Alexa, controles de Hogar digital y reproducción en streaming HD",
-    "precio": "44,99€",
-    "url": "https://amzn.to/4v2PNp2?tag=lonecesitoya-21",
-    "imagen": "https://m.media-amazon.com/images/I/51UwTe22aOL._AC_SX425_.jpg",
-    "categoria": "tecnologia",
-    "fecha": "2026-06-07T13:11:03.293398"
   }
 ]

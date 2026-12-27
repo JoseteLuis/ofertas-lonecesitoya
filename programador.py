@@ -6,7 +6,7 @@ import base64
 import threading
 import uuid
 from contextlib import contextmanager
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import pytz
 
 import os
@@ -380,6 +380,28 @@ def _publicar_instagram(mensaje, imagen):
 def _longitud_telegram(texto):
     return len(texto.encode('utf-16-le')) // 2
 
+
+def _precio_publicable(producto):
+    precio = producto.get('precio', '')
+    if producto.get('_fuente') != 'amazon_creators_api':
+        return precio
+
+    actualizado = producto.get('_datos_actualizados')
+    if not isinstance(actualizado, str):
+        raise ValueError('La oferta de Amazon no tiene fecha de actualización válida.')
+    try:
+        fecha_actualizacion = datetime.fromisoformat(
+            actualizado.replace('Z', '+00:00')
+        )
+    except ValueError as error:
+        raise ValueError('La fecha de actualización de la oferta de Amazon no es válida.') from error
+    if fecha_actualizacion.tzinfo is None:
+        raise ValueError('La fecha de actualización de la oferta de Amazon no incluye zona horaria.')
+    if datetime.now(timezone.utc) - fecha_actualizacion > timedelta(hours=24):
+        return ''
+    return precio
+
+
 def _caption_telegram_corto(emoji, titulo, precio, url, hashtags):
     partes_finales = []
     if precio:
@@ -433,7 +455,7 @@ def publicar_producto(
     emoji = cat['emoji']
     hashtags = cat['hashtags']
     titulo = producto.get('titulo', '')
-    precio = producto.get('precio', '')
+    precio = _precio_publicable(producto)
     url = producto.get('url', '')
     imagen = producto.get('imagen', '')
     mensaje_extra = mensaje_extra or producto.get('desc', '')
@@ -532,8 +554,11 @@ def publicar_producto(
     if guardar_historial:
         oferta = {
             key: value for key, value in producto.items()
-            if key not in ('_publicado_en', '_cola_id')
+            if key not in (
+                '_publicado_en', '_cola_id', '_fuente', '_datos_actualizados'
+            )
         }
+        oferta['precio'] = precio
         oferta['fecha'] = datetime.now().isoformat()
         try:
             guardar_en_github(oferta)

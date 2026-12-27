@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "asin": "B09B8X9RGM",
+    "titulo": "Amazon Echo Dot (5.ª gen.), Antracita | Altavoz inteligente Bluetooth, Wifi, Con sonido más potente y de mayor amplitud, Con acceso anticipado a Alexa+",
+    "precio": "34,63 €",
+    "url": "https://www.amazon.es/dp/B09B8X9RGM?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31B4IGJSyAL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "85b3981b-a26a-477d-a9e0-57cf59ba032e",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-27T23:51:41.003148+00:00"
+  },
+  {
+    "asin": "B09B94956P",
+    "titulo": "Amazon Echo Dot (5.ª gen.), Blanco | Altavoz inteligente Bluetooth, Wifi, Con sonido más potente y de mayor amplitud, Con acceso anticipado a Alexa+",
+    "precio": "34,63 €",
+    "url": "https://www.amazon.es/dp/B09B94956P?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/21I+qLzXNsL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "c546f4e3-afd0-45f6-9f33-045163a59917",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-27T23:51:41.003198+00:00"
+  },
+  {
+    "asin": "B0C2S2J7JP",
+    "titulo": "Amazon Echo Spot, Negro | Despertador inteligente, Sonido de calidad, Con acceso anticipado a Alexa+",
+    "precio": "44,99 €",
+    "url": "https://www.amazon.es/dp/B0C2S2J7JP?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31358d5XlsL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "fedbeb08-402c-423d-8878-08d457f0da85",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-27T23:51:41.003223+00:00"
+  }
+]

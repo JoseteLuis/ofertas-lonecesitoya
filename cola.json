@@ -94,5 +94,65 @@
     "_cola_id": "c80ab2b6-7745-4e93-a301-043e3566ae65",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-28T08:55:03.170599+00:00"
+  },
+  {
+    "asin": "B0GV2229ZF",
+    "titulo": "Amazon Kids Echo Dot (última generación), Pulpo | Alexa para niños, Con sonido espectacular, 1 año de Kids+ incluido, Control parental, Ayuda para dormir",
+    "precio": "54,99 €",
+    "url": "https://www.amazon.es/dp/B0GV2229ZF?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/411e8GycVtL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "017426a9-29c5-4ae1-ab95-9a613586f66e",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T19:07:39.006433+00:00"
+  },
+  {
+    "asin": "B0BQ2LPSQ3",
+    "titulo": "Cecotec Aspirador sin Bolsas Potente de Trineo Conga Rockstar Multicyclonic. 800 W, Multiciclónico, Capacidad 2,5 L, Filtro de Alta Eficiencia, Tubo Telescópico Metálico, Accesorios",
+    "precio": "49,99 €",
+    "url": "https://www.amazon.es/dp/B0BQ2LPSQ3?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41iaWoYQ-PL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "98296bf7-4ae4-4a65-9e8c-4b4423dd899e",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T19:07:33.661117+00:00"
+  },
+  {
+    "asin": "B07SD174N8",
+    "titulo": "PUMA Zapatillas Anzarun Lite Unisex, Black-White, 44 EU | Exterior de malla fresco y plantilla SoftFoam+, comodidad ligera para cualquier ocasión",
+    "precio": "31,56 €",
+    "url": "https://www.amazon.es/dp/B07SD174N8?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31IoJ2sEYHL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "221a1182-2dab-4f27-a82e-050d74e78544",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T19:07:37.315184+00:00"
+  },
+  {
+    "asin": "B0FSXZD3JR",
+    "titulo": "DTKID Reloj Digital Niño 7 Colores LED 3ATM con Alarma | Fácil de Leer Reloj Infantil con Despertador,Cronómetro,Fecha,Reloj Deportivo al Aire Libre Impermeable",
+    "precio": "12,00 €",
+    "url": "https://www.amazon.es/dp/B0FSXZD3JR?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41rX4wnfVOL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "0e126d3d-8d04-4ef6-b54a-fa7c5b1acd53",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T19:07:39.007561+00:00"
+  },
+  {
+    "asin": "B09V82MMSJ",
+    "titulo": "Utopia Bedding Edredón Ligero 200 g/m²,135x200cm,Cama 80,Gris | Edredón Fresco y Transpirable De Que Transmite Ligereza, Ideal para Un Sueño Cómodo y Reparador En Noches Cálidas",
+    "precio": "15,79 €",
+    "url": "https://www.amazon.es/dp/B09V82MMSJ?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41UPmMCCEjL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "91523870-67cd-4be0-b2f2-6e9fc95058a4",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T19:07:33.661440+00:00"
   }
 ]

@@ -1,21 +1,5 @@
 [
   {
-    "asin": "B0DJGCX6Q2",
-    "titulo": "Amazon Fire TV Stick HD (última generación) | Streaming en HD de alta velocidad, Configuración fácil, TV gratuita y en directo, Encuentra series más rápido con Alexa+",
-    "precio": "25,99 €",
-    "url": "https://www.amazon.es/dp/B0DJGCX6Q2?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
-    "imagen": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
-    "categoria": "tecnologia",
-    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
-    "_cola_id": "26af8da8-d47d-4322-9ded-a8c7c90c6e5f",
-    "_fuente": "amazon_creators_api",
-    "_datos_actualizados": "2026-12-27T23:57:35.152251+00:00",
-    "_publicado_en": [
-      "facebook",
-      "instagram"
-    ]
-  },
-  {
     "asin": "B0FNWCYLZN",
     "titulo": "Soundcore P31i de Anker Auriculares Bluetooth con Cancelación de Ruido | Auriculare con Traductor, Sonido de Alta Resolución LDAC, 50h de Uso, Carga Rápida, Audio Espacial, IP55",
     "precio": "36,99 €",
@@ -230,6 +214,22 @@
     "_cola_id": "c546f4e3-afd0-45f6-9f33-045163a59917",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-27T23:51:41.003198+00:00",
+    "_publicado_en": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  {
+    "asin": "B0DJGCX6Q2",
+    "titulo": "Amazon Fire TV Stick HD (última generación) | Streaming en HD de alta velocidad, Configuración fácil, TV gratuita y en directo, Encuentra series más rápido con Alexa+",
+    "precio": "25,99 €",
+    "url": "https://www.amazon.es/dp/B0DJGCX6Q2?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "26af8da8-d47d-4322-9ded-a8c7c90c6e5f",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-27T23:57:35.152251+00:00",
     "_publicado_en": [
       "facebook",
       "instagram"

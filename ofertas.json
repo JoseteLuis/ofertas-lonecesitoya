@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B09RMT1G8V",
+    "titulo": "Pepe Jeans London Original Basic 3n Camiseta Slim Fit para Hombre, Negra",
+    "precio": "12,30 €",
+    "url": "https://www.amazon.es/dp/B09RMT1G8V?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41-YeE0H35L._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-28T21:41:11.922240"
+  },
+  {
     "asin": "B07H5X7RH5",
     "titulo": "Skechers Mujer Uno Stand On Air zapatilla de deporte, Black Durabuck/ Mesh, 38 EU",
     "precio": "39,99 €",
@@ -4683,14 +4693,5 @@
     "categoria": "hogar",
     "imagen": "https://m.media-amazon.com/images/I/71Qi37PEE9L._AC_SX679_.jpg",
     "fecha": "2026-10-31T13:06:42.906674"
-  },
-  {
-    "titulo": "2 Uds Estanterías Almacenaje Pesadas, Carga de 875kg, 180x90x40cm",
-    "precio": "44,99€",
-    "desc": "",
-    "url": "https://www.amazon.es/dp/B0FNVM21ZV?tag=lonecesitoya-21",
-    "categoria": "hogar",
-    "imagen": "https://m.media-amazon.com/images/I/71TCVzZNV2L._AC_SX569_.jpg",
-    "fecha": "2026-10-28T22:12:01.477168"
   }
 ]

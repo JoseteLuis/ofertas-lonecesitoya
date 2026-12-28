@@ -14,6 +14,11 @@ on:
         required: true
         type: number
         default: 20
+      max_products_per_run:
+        description: Máximo de productos para añadir en esta ejecución
+        required: true
+        type: number
+        default: 5
 
 permissions:
   contents: write
@@ -41,8 +46,8 @@ jobs:
           AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
           AMAZON_SEARCH_KEYWORDS: ${{ inputs.keywords || vars.AMAZON_SEARCH_KEYWORDS }}
           AMAZON_MIN_SAVING_PERCENT: ${{ inputs.min_saving_percent || vars.AMAZON_MIN_SAVING_PERCENT || '20' }}
+          AMAZON_MAX_PRODUCTS_PER_RUN: ${{ inputs.max_products_per_run || vars.AMAZON_MAX_PRODUCTS_PER_RUN || '5' }}
           AMAZON_ITEM_COUNT: '10'
-          AMAZON_MAX_PRODUCTS_PER_RUN: '3'
           AFFILIATE_TAG: ${{ vars.AFFILIATE_TAG || 'lonecesitoya-21' }}
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_ACTIONS: 'true'

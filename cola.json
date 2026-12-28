@@ -106,5 +106,65 @@
     "_cola_id": "55efea2c-61cd-4e4b-87b1-dbeae91bcb85",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-28T00:04:19.865000+00:00"
+  },
+  {
+    "asin": "B09B8X9RGM",
+    "titulo": "Amazon Echo Dot (5.ª gen.), Antracita | Altavoz inteligente Bluetooth, Wifi, Con sonido más potente y de mayor amplitud, Con acceso anticipado a Alexa+",
+    "precio": "34,63 €",
+    "url": "https://www.amazon.es/dp/B09B8X9RGM?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31B4IGJSyAL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "ec90a759-ee01-4268-9fa7-2c741118043a",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T00:10:25.380638+00:00"
+  },
+  {
+    "asin": "B0DDNKQLZL",
+    "titulo": "Farerkass Pelota Saltarina Niños con Cinta Color, 25mm, 30 Piezas | Relleno Piñatas de Cumpleaños Infantil, Para Bolsas Regalos, Fiesta Infantil y Cumpleaños",
+    "precio": "9,21 €",
+    "url": "https://www.amazon.es/dp/B0DDNKQLZL?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/51wUKReNc8L._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "64608660-b99c-436e-b83f-827b8eb1fc07",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T00:10:32.703691+00:00"
+  },
+  {
+    "asin": "B0C2S2J7JP",
+    "titulo": "Amazon Echo Spot, Negro | Despertador inteligente, Sonido de calidad, Con acceso anticipado a Alexa+",
+    "precio": "44,99 €",
+    "url": "https://www.amazon.es/dp/B0C2S2J7JP?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31358d5XlsL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "d5ef9be9-dc89-4cf4-ad20-7589b1e37051",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T00:10:25.380709+00:00"
+  },
+  {
+    "asin": "B0DKLFHZDH",
+    "titulo": "Amazon Echo Dot Max (última generación), Grafito | Altavoz con sonido envolvente, Controlador de hogar digital integrado, Con acceso anticipado a Alexa+",
+    "precio": "54,99 €",
+    "url": "https://www.amazon.es/dp/B0DKLFHZDH?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/315gy0GawAL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "75db1886-955e-4bd7-a1a7-7763cb5cf63a",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T00:10:27.359314+00:00"
+  },
+  {
+    "asin": "B07H5X7RH5",
+    "titulo": "Skechers Mujer Uno Stand On Air zapatilla de deporte, Black Durabuck/ Mesh, 38 EU",
+    "precio": "39,99 €",
+    "url": "https://www.amazon.es/dp/B07H5X7RH5?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31j0d9tbLKL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "06b3981c-d527-451c-8cb0-261af9effe5a",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T00:10:29.233963+00:00"
   }
 ]

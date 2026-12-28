@@ -187,7 +187,23 @@ def _asin_de_producto(producto):
     return ''
 
 
-def encolar_productos(productos, max_productos=3, max_cola=12):
+def _intercalar_productos(grupos):
+    intercalados = []
+    asins_vistos = set()
+    cantidad_maxima = max((len(grupo) for grupo in grupos), default=0)
+    for indice in range(cantidad_maxima):
+        for grupo in grupos:
+            if indice >= len(grupo):
+                continue
+            producto = grupo[indice]
+            if producto['asin'] in asins_vistos:
+                continue
+            intercalados.append(producto)
+            asins_vistos.add(producto['asin'])
+    return intercalados
+
+
+def encolar_productos(productos, max_productos=5, max_cola=12):
     if not productos:
         print('[INFO] Amazon no devolvió ofertas válidas.')
         return 0
@@ -232,7 +248,7 @@ def ejecutar():
     try:
         min_saving_percent = int(os.environ.get('AMAZON_MIN_SAVING_PERCENT', '20'))
         item_count = int(os.environ.get('AMAZON_ITEM_COUNT', '10'))
-        max_productos = int(os.environ.get('AMAZON_MAX_PRODUCTS_PER_RUN', '3'))
+        max_productos = int(os.environ.get('AMAZON_MAX_PRODUCTS_PER_RUN', '5'))
     except ValueError as error:
         raise ValueError(
             'AMAZON_MIN_SAVING_PERCENT, AMAZON_ITEM_COUNT y '
@@ -246,17 +262,18 @@ def ejecutar():
         raise ValueError('AMAZON_MAX_PRODUCTS_PER_RUN debe estar entre 1 y 10.')
 
     token = _obtener_token(client_id, client_secret)
-    candidatos = []
-    asins_vistos = set()
+    grupos_candidatos = []
     for keywords in keywords_list:
+        candidatos_busqueda = []
         for item in _buscar(
             token, affiliate_tag, keywords, min_saving_percent, item_count
         ):
             producto = convertir_producto(item, keywords)
-            if producto and producto['asin'] not in asins_vistos:
-                candidatos.append(producto)
-                asins_vistos.add(producto['asin'])
+            if producto:
+                candidatos_busqueda.append(producto)
+        grupos_candidatos.append(candidatos_busqueda)
 
+    candidatos = _intercalar_productos(grupos_candidatos)
     total = encolar_productos(candidatos, max_productos=max_productos)
     print('[OK] Se añadieron ' + str(total) + ' productos nuevos a la cola.')
 

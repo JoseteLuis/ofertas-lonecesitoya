@@ -26,11 +26,40 @@ RECURSOS = [
     'offersV2.listings.dealDetails'
 ]
 CATEGORIAS_POR_PALABRA = {
-    'hogar': ('hogar', 'casa', 'cocina', 'decoracion', 'jardin'),
-    'tecnologia': ('tecnologia', 'electronica', 'informatica', 'movil', 'gaming'),
+    'infantil': ('infantil', 'ninos', 'ninas', 'juguetes', 'juguete', 'bebe'),
     'deporte': ('deporte', 'fitness', 'gym', 'bicicleta', 'running'),
-    'moda': ('moda', 'ropa', 'zapatos', 'fashion'),
-    'infantil': ('infantil', 'ninos', 'juguetes', 'bebe')
+    'moda': ('moda', 'ropa', 'zapatos', 'zapatillas', 'fashion'),
+    'tecnologia': ('tecnologia', 'electronica', 'informatica', 'movil', 'gaming'),
+    'hogar': ('hogar', 'casa', 'cocina', 'decoracion', 'jardin')
+}
+PALABRAS_POR_CATEGORIA = {
+    'infantil': (
+        'juguete', 'juguetes', 'bebe', 'nino', 'ninos', 'nina', 'ninas',
+        'infantil', 'escolar', 'educativo', 'muneca', 'peluche', 'puzzle'
+    ),
+    'deporte': (
+        'deporte', 'fitness', 'gimnasio', 'gym', 'bicicleta', 'running',
+        'yoga', 'pesas', 'mancuerna', 'senderismo', 'natacion', 'futbol',
+        'tenis', 'padel', 'ciclismo', 'escalada', 'camping'
+    ),
+    'moda': (
+        'ropa', 'camisa', 'pantalon', 'vestido', 'zapato', 'zapatilla',
+        'bolso', 'cinturon', 'gorra', 'abrigo', 'chaqueta', 'sudadera',
+        'calcetines', 'moda', 'joya', 'reloj', 'perfume', 'gafas'
+    ),
+    'tecnologia': (
+        'movil', 'telefono', 'tablet', 'ordenador', 'portatil', 'auricular',
+        'altavoz', 'camara', 'televisor', 'smartwatch', 'router', 'disco',
+        'usb', 'teclado', 'raton', 'monitor', 'impresora', 'cargador',
+        'bateria', 'gaming', 'proyector', 'echo', 'alexa', 'kindle',
+        'consola', 'wifi', 'bluetooth'
+    ),
+    'hogar': (
+        'hogar', 'cocina', 'mueble', 'lampara', 'cama', 'sofa', 'bano',
+        'limpieza', 'aspirador', 'aspiradora', 'olla', 'sarten', 'vajilla',
+        'decoracion', 'jardin', 'herramienta', 'colchon', 'almohada',
+        'toalla', 'cafetera', 'freidora', 'horno', 'batidora'
+    )
 }
 
 
@@ -102,13 +131,38 @@ def _buscar(token, affiliate_tag, keywords, min_saving_percent, item_count):
     return productos
 
 
+def _normalizar_texto(texto):
+    texto = unicodedata.normalize('NFKD', texto.casefold())
+    return ''.join(
+        caracter for caracter in texto if not unicodedata.combining(caracter)
+    )
+
+
+def _contiene_palabra(texto, palabra):
+    return re.search(
+        r'(?<![a-z0-9])' + re.escape(palabra) + r'(?![a-z0-9])',
+        texto
+    ) is not None
+
+
 def _categoria_para_busqueda(keywords):
-    texto = unicodedata.normalize('NFKD', keywords.casefold())
-    texto = ''.join(caracter for caracter in texto if not unicodedata.combining(caracter))
+    texto = _normalizar_texto(keywords.casefold())
     for categoria, palabras in CATEGORIAS_POR_PALABRA.items():
-        if any(palabra in texto for palabra in palabras):
+        if any(_contiene_palabra(texto, palabra) for palabra in palabras):
             return categoria
     return 'hogar'
+
+
+def _categoria_para_producto(titulo, categoria_busqueda):
+    texto = _normalizar_texto(titulo.casefold())
+    coincidencias = {
+        categoria: sum(
+            1 for palabra in palabras if _contiene_palabra(texto, palabra)
+        )
+        for categoria, palabras in PALABRAS_POR_CATEGORIA.items()
+    }
+    categoria = max(coincidencias, key=coincidencias.get)
+    return categoria if coincidencias[categoria] else categoria_busqueda
 
 
 def convertir_producto(item, keywords):
@@ -164,7 +218,9 @@ def convertir_producto(item, keywords):
         'precio': precio,
         'url': detalle_url,
         'imagen': imagen,
-        'categoria': _categoria_para_busqueda(keywords),
+        'categoria': _categoria_para_producto(
+            titulo, _categoria_para_busqueda(keywords)
+        ),
         'desc': (
             'Como asociado de Amazon, obtengo ingresos por las compras adscritas '
             'que cumplen los requisitos.'
@@ -187,20 +243,44 @@ def _asin_de_producto(producto):
     return ''
 
 
+def _clave_titulo(producto):
+    titulo = producto.get('titulo', '')
+    if not isinstance(titulo, str):
+        return ''
+    return ' '.join(re.findall(r'[a-z0-9]+', _normalizar_texto(titulo.casefold())))
+
+
 def _intercalar_productos(grupos):
     intercalados = []
     asins_vistos = set()
+    titulos_vistos = set()
     cantidad_maxima = max((len(grupo) for grupo in grupos), default=0)
     for indice in range(cantidad_maxima):
         for grupo in grupos:
             if indice >= len(grupo):
                 continue
             producto = grupo[indice]
-            if producto['asin'] in asins_vistos:
+            asin = _asin_de_producto(producto)
+            titulo = _clave_titulo(producto)
+            if (
+                (asin and asin in asins_vistos)
+                or (titulo and titulo in titulos_vistos)
+            ):
                 continue
             intercalados.append(producto)
-            asins_vistos.add(producto['asin'])
+            if asin:
+                asins_vistos.add(asin)
+            if titulo:
+                titulos_vistos.add(titulo)
     return intercalados
+
+
+def _equilibrar_por_categoria(productos):
+    grupos = {}
+    for producto in productos:
+        categoria = producto.get('categoria', 'hogar')
+        grupos.setdefault(categoria, []).append(producto)
+    return _intercalar_productos(list(grupos.values()))
 
 
 def encolar_productos(productos, max_productos=5, max_cola=50):
@@ -217,16 +297,42 @@ def encolar_productos(productos, max_productos=5, max_cola=50):
         def anadir(cola):
             if len(cola) >= max_cola:
                 return cola, 0, False
-            asins_existentes = {
-                asin for asin in (_asin_de_producto(item) for item in cola) if asin
-            }
+            historial, _ = programador._leer_archivo_github(programador.GITHUB_FILE)
+            if historial is None:
+                historial = []
+            if not isinstance(historial, list):
+                raise ValueError(
+                    'El historial de ofertas de GitHub no contiene una lista válida.'
+                )
+            productos_existentes = [
+                item for item in cola if isinstance(item, dict)
+            ] + [
+                item for item in historial if isinstance(item, dict)
+            ]
+            asins_existentes = set()
+            titulos_existentes = set()
+            for existente in productos_existentes:
+                asin = _asin_de_producto(existente)
+                titulo = _clave_titulo(existente)
+                if asin:
+                    asins_existentes.add(asin)
+                if titulo:
+                    titulos_existentes.add(titulo)
+
             anadidos = []
             for producto in productos:
                 asin = producto['asin']
-                if asin in asins_existentes or len(anadidos) >= max_productos:
+                titulo = _clave_titulo(producto)
+                if (
+                    asin in asins_existentes
+                    or (titulo and titulo in titulos_existentes)
+                    or len(anadidos) >= max_productos
+                ):
                     continue
                 anadidos.append(producto)
                 asins_existentes.add(asin)
+                if titulo:
+                    titulos_existentes.add(titulo)
             if not anadidos:
                 return cola, 0, False
             cola.extend(anadidos)
@@ -273,7 +379,9 @@ def ejecutar():
                 candidatos_busqueda.append(producto)
         grupos_candidatos.append(candidatos_busqueda)
 
-    candidatos = _intercalar_productos(grupos_candidatos)
+    candidatos = _equilibrar_por_categoria(
+        _intercalar_productos(grupos_candidatos)
+    )
     total = encolar_productos(candidatos, max_productos=max_productos)
     print('[OK] Se añadieron ' + str(total) + ' productos nuevos a la cola.')
 

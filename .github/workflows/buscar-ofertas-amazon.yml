@@ -2,7 +2,7 @@ name: Buscar ofertas de Amazon
 
 on:
   schedule:
-    - cron: '17 0,6,12,18 * * *'
+    - cron: '17 0,3,6,9,12,15,18,21 * * *'
   workflow_dispatch:
     inputs:
       keywords:

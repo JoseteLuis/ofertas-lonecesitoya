@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B07H5X7RH5",
+    "titulo": "Skechers Mujer Uno Stand On Air zapatilla de deporte, Black Durabuck/ Mesh, 38 EU",
+    "precio": "39,99 €",
+    "url": "https://www.amazon.es/dp/B07H5X7RH5?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31j0d9tbLKL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-28T20:02:26.389171"
+  },
+  {
     "asin": "B0DDNKQLZL",
     "titulo": "Farerkass Pelota Saltarina Niños con Cinta Color, 25mm, 30 Piezas | Relleno Piñatas de Cumpleaños Infantil, Para Bolsas Regalos, Fiesta Infantil y Cumpleaños",
     "precio": "9,21 €",
@@ -4682,14 +4692,5 @@
     "categoria": "hogar",
     "imagen": "https://m.media-amazon.com/images/I/71TCVzZNV2L._AC_SX569_.jpg",
     "fecha": "2026-10-28T22:12:01.477168"
-  },
-  {
-    "titulo": "Panini Copa Mundial de la FIFA 2026 Trading Cards Game Blister 7 Fundas + 4 Tarjetas edición Limitada",
-    "precio": "14,59€",
-    "desc": "",
-    "url": "https://amzn.to/43zcwwE?tag=lonecesitoya-21",
-    "categoria": "deporte",
-    "imagen": "https://m.media-amazon.com/images/I/61j0IWnPDLL._AC_SY879_.jpg",
-    "fecha": "2026-06-14T14:31:17.348011"
   }
 ]

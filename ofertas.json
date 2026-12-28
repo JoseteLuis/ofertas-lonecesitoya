@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B07C61C6ZS",
+    "titulo": "JACK & JONES Sudadera con Capucha Logotipo",
+    "precio": "20,49 €",
+    "url": "https://www.amazon.es/dp/B07C61C6ZS?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31w3naWNkVL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-28T12:50:11.941044"
+  },
+  {
     "asin": "B0DPHMRS9V",
     "titulo": "Magcubic Mini Proyector Portátil 4K Soporte [App Integrada] Android 14 | 1080P Full HD Soporte Projector, WiFi 6, Bluetooth 5.4, Altavoz 5W, 200 ANSI, para Móvil, Smart TV, Cine en Casa – HY300Pro",
     "precio": "55,99 €",
@@ -4671,13 +4681,5 @@
     "imagen": "https://m.media-amazon.com/images/I/61GKf7ax14L._AC_SX679_.jpg",
     "categoria": "tecnologia",
     "fecha": "2026-06-07T13:35:04.282539"
-  },
-  {
-    "titulo": "Cortos Pantalones Hombre Cargo Bermudas de Trabajo Deportivos Hombre Verano Cargo Cortos Casual Bermudas Shorts Running Deporte con Múltiples Bolsillos",
-    "precio": "13,59",
-    "url": "https://amzn.to/4e6QfLn?tag=lonecesitoya-21",
-    "imagen": "https://m.media-amazon.com/images/I/716oEUDVDxL._AC_SX679_.jpg",
-    "categoria": "moda",
-    "fecha": "2026-06-07T13:23:53.441377"
   }
 ]

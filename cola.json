@@ -166,5 +166,65 @@
     "_cola_id": "06b3981c-d527-451c-8cb0-261af9effe5a",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-28T00:10:29.233963+00:00"
+  },
+  {
+    "asin": "B09RMT1G8V",
+    "titulo": "Pepe Jeans London Original Basic 3n Camiseta Slim Fit para Hombre, Negra",
+    "precio": "12,30 €",
+    "url": "https://www.amazon.es/dp/B09RMT1G8V?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41-YeE0H35L._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "55b9b7c9-4be4-410c-a905-f2f83d012ed5",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T06:35:48.490810+00:00"
+  },
+  {
+    "asin": "B09B2R276Z",
+    "titulo": "Amazon Echo Show 5 (última generación), Gris azulado | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
+    "precio": "64,38 €",
+    "url": "https://www.amazon.es/dp/B09B2R276Z?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31F68AEi1yL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "90c96476-7c82-479b-a426-817b462b9690",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T06:35:46.394542+00:00"
+  },
+  {
+    "asin": "B0CKJK36MD",
+    "titulo": "PUMA Zapatillas Club II Era Unisex, White-Black-Vapor Gray, 43 EU | Legado futbolero en piel y ante, entresuela de textura gruesa para recorrer la ciudad con comodidad",
+    "precio": "33,00 €",
+    "url": "https://www.amazon.es/dp/B0CKJK36MD?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31JzEYsehAL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "92b6bf7b-7afc-4a82-810e-938cf60a6bc0",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T06:35:50.335962+00:00"
+  },
+  {
+    "asin": "B0BLZ9N7XW",
+    "titulo": "Camara Fotos Infantil,ARNSSIEN Cámara de Fotos Digital con Lente de180°Flip | 1080P Camara de Fotos para Niños Pantalla de 2,4”, Juguete Regalo 3 4 5 6 7 8 9 10 11 12 Niña Niño de Fiestas Cumpleaños,X101",
+    "precio": "28,28 €",
+    "url": "https://www.amazon.es/dp/B0BLZ9N7XW?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/51XmI31vVML._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "1270672e-e618-4718-828d-5f2550c38cce",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T06:35:52.188156+00:00"
+  },
+  {
+    "asin": "B09B2TH45G",
+    "titulo": "Amazon Echo Show 5 (última generación), Blanco | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
+    "precio": "64,99 €",
+    "url": "https://www.amazon.es/dp/B09B2TH45G?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31HQnzAwgeL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "60f2213e-17be-41a9-8ad2-da44ca6f8e17",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T06:35:46.394560+00:00"
   }
 ]

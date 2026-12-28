@@ -476,9 +476,9 @@ def publicar_producto(
         partes_sociales.append('\U0001f6d2 ' + url)
     partes_sociales.append(hashtags)
     mensaje_social = '\n\n'.join(partes_sociales)
-    mensaje = emoji + ' *' + titulo + '*\n\n' if titulo else emoji + '\n\n'
+    mensaje = emoji + ' ' + titulo + '\n\n' if titulo else emoji + '\n\n'
     if precio:
-        mensaje += '\U0001f4b0 *' + precio + '*\n\n'
+        mensaje += '\U0001f4b0 ' + precio + '\n\n'
     if mensaje_extra:
         mensaje += mensaje_extra + '\n\n'
     mensaje += '\U0001f6d2 ' + url + '\n\n'
@@ -494,26 +494,23 @@ def publicar_producto(
             if canal == 'telegram':
                 if imagen and imagen.startswith('http'):
                     caption = mensaje
-                    parse_mode = 'Markdown'
                     if _longitud_telegram(caption) > 1024:
                         caption = _caption_telegram_corto(
                             emoji, titulo, precio, url, hashtags
                         )
-                        parse_mode = None
                     respuesta = requests.post(
                         'https://api.telegram.org/bot' + BOT_TOKEN + '/sendPhoto',
                         json={
                             'chat_id': CHAT_ID,
                             'photo': imagen,
-                            'caption': caption,
-                            **({'parse_mode': parse_mode} if parse_mode else {})
+                            'caption': caption
                         },
                         timeout=10
                     )
                 else:
                     respuesta = requests.post(
                         'https://api.telegram.org/bot' + BOT_TOKEN + '/sendMessage',
-                        json={'chat_id': CHAT_ID, 'text': mensaje, 'parse_mode': 'Markdown'},
+                        json={'chat_id': CHAT_ID, 'text': mensaje},
                         timeout=10
                     )
                 try:

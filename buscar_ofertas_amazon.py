@@ -203,7 +203,7 @@ def _intercalar_productos(grupos):
     return intercalados
 
 
-def encolar_productos(productos, max_productos=5, max_cola=12):
+def encolar_productos(productos, max_productos=5, max_cola=50):
     if not productos:
         print('[INFO] Amazon no devolvió ofertas válidas.')
         return 0

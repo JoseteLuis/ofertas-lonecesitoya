@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B07S6QLN7X",
+    "titulo": "adidas Hombre Strutter Shoes, Ftwr White/Core Black/Active Red, 43 1/3 EU",
+    "precio": "29,94 €",
+    "url": "https://www.amazon.es/dp/B07S6QLN7X?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31A1ehK35zL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-28T13:20:33.405672"
+  },
+  {
     "asin": "B07C61C6ZS",
     "titulo": "JACK & JONES Sudadera con Capucha Logotipo",
     "precio": "20,49 €",
@@ -4673,13 +4683,5 @@
     "imagen": "https://m.media-amazon.com/images/I/71pmAToVo5L._AC_SX679_.jpg",
     "categoria": "deporte",
     "fecha": "2026-06-09T19:26:53.862602"
-  },
-  {
-    "titulo": "Dell Latitude 5420 - Pantalla táctil portátil profesional, 14\" FHD, Intel Core i5-1145G7, 16 GB de RAM, 512 GB SSD, teclado QWERTY de EE. UU., Windows 11 Pro (reacondicionado)",
-    "precio": "322,00€",
-    "url": "https://amzn.to/3Sbdcpv?tag=lonecesitoya-21",
-    "imagen": "https://m.media-amazon.com/images/I/61GKf7ax14L._AC_SX679_.jpg",
-    "categoria": "tecnologia",
-    "fecha": "2026-06-07T13:35:04.282539"
   }
 ]

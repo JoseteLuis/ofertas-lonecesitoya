@@ -130,5 +130,65 @@
     "_cola_id": "1270672e-e618-4718-828d-5f2550c38cce",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-28T06:35:52.188156+00:00"
+  },
+  {
+    "asin": "B09B8X9RGM",
+    "titulo": "Amazon Echo Dot (5.ª gen.), Antracita | Altavoz inteligente Bluetooth, Wifi, Con sonido más potente y de mayor amplitud, Con acceso anticipado a Alexa+",
+    "precio": "34,63 €",
+    "url": "https://www.amazon.es/dp/B09B8X9RGM?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31B4IGJSyAL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "9e838f69-6737-4247-af6a-1e32f3bebe91",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T08:55:03.170080+00:00"
+  },
+  {
+    "asin": "B00R3Z49G6",
+    "titulo": "Amazon Basics Juego de Cuchillos de Cocina y Soporte (14 Piezas), Negro",
+    "precio": "19,94 €",
+    "url": "https://www.amazon.es/dp/B00R3Z49G6?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41jCgZLFJGL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "f4603feb-5495-4402-ad16-314b5ac2b79f",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T08:55:05.372664+00:00"
+  },
+  {
+    "asin": "B09B94956P",
+    "titulo": "Amazon Echo Dot (5.ª gen.), Blanco | Altavoz inteligente Bluetooth, Wifi, Con sonido más potente y de mayor amplitud, Con acceso anticipado a Alexa+",
+    "precio": "34,63 €",
+    "url": "https://www.amazon.es/dp/B09B94956P?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/21I+qLzXNsL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "ca1168c8-cf09-4375-9f1f-f3b92d691b39",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T08:55:05.371040+00:00"
+  },
+  {
+    "asin": "B0H4R9ZX55",
+    "titulo": "Vaporeta Limpieza Hogar, Vaporeta de Mano 4 Bar, 13s Calentamiento Rápido | 1700ml Tanque 6 Niveles Ajustables Limpiador Vapor a 120 °C con 16 Accesorios para Cocina Baño Juntas Ventanas Auto Tapicería",
+    "precio": "57,00 €",
+    "url": "https://www.amazon.es/dp/B0H4R9ZX55?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41gcDtwujQL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "89189011-4dd2-4bcc-a2c5-06adea604086",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T08:55:05.373251+00:00"
+  },
+  {
+    "asin": "B0C2S2J7JP",
+    "titulo": "Amazon Echo Spot, Negro | Despertador inteligente, Sonido de calidad, Con acceso anticipado a Alexa+",
+    "precio": "44,99 €",
+    "url": "https://www.amazon.es/dp/B0C2S2J7JP?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31358d5XlsL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "c80ab2b6-7745-4e93-a301-043e3566ae65",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T08:55:03.170599+00:00"
   }
 ]

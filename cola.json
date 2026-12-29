@@ -214,5 +214,65 @@
     "_cola_id": "eeffda57-7401-4385-9fac-a337866e639f",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-29T09:38:23.938356+00:00"
+  },
+  {
+    "asin": "B0FL2JGPYH",
+    "titulo": "Cecotec Robot Aspirador Navegación Giroscópica Conga M10 Advance Aqua Pro | 3000Pa de Succión, Barre, Aspira, Friega y Pasa la Mopa, App, Autonomía 150mins, Sensores Anticaídas y 2 Cepillos Laterales",
+    "precio": "89,90 €",
+    "url": "https://www.amazon.es/dp/B0FL2JGPYH?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/51T1YzeHYrL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "e5c0fc5c-396f-40a5-aa8b-b5084b615f95",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T15:01:41.636301+00:00"
+  },
+  {
+    "asin": "B0D8QNXPB7",
+    "titulo": "DTKID Reloj Infantil 3ATM, Negro, Correa de Silicona | Impermeable, Correa de Silicona, Esfera Luminosa, Reloj Simulado Adecuado para Deportes al Aire Libre y Aprendizaje",
+    "precio": "9,99 €",
+    "url": "https://www.amazon.es/dp/B0D8QNXPB7?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/4182huy5EpL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "aaac3ce5-e429-454f-8d14-e26e291b62ab",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T15:01:47.200609+00:00"
+  },
+  {
+    "asin": "B077M93XR4",
+    "titulo": "PUMA Unisex ST Runner v2 NL Sneakers, Puma Black-Puma White, 37 EU",
+    "precio": "20,81 €",
+    "url": "https://www.amazon.es/dp/B077M93XR4?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31bfZ2l9l4L._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "adf29d89-c0d5-40a8-9c0e-fead2cb9e543",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T15:01:45.381491+00:00"
+  },
+  {
+    "asin": "B0D5J2TMQL",
+    "titulo": "adidas Mujer Breaknet Sleek Shoes, Shadow Navy/Pink Spark/Off White, 39 1/3 EU",
+    "precio": "36,99 €",
+    "url": "https://www.amazon.es/dp/B0D5J2TMQL?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/21XRkhxvwwL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "9737da53-bbf9-4204-8673-cfa87b362ba8",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T15:01:43.459979+00:00"
+  },
+  {
+    "asin": "B0CKRZVC8C",
+    "titulo": "adidas Hombre Runfalcon 5 Running Shoes, Core Black/Core Black/Core Black, 39 1/3 EU",
+    "precio": "33,00 €",
+    "url": "https://www.amazon.es/dp/B0CKRZVC8C?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/21XDNA-4DjL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "8987e2ef-2258-4a88-a3a6-df836b32d5fa",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T15:01:45.381696+00:00"
   }
 ]

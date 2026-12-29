@@ -1,20 +1,5 @@
 [
   {
-    "asin": "B0FSXZD3JR",
-    "titulo": "DTKID Reloj Digital Niño 7 Colores LED 3ATM con Alarma | Fácil de Leer Reloj Infantil con Despertador,Cronómetro,Fecha,Reloj Deportivo al Aire Libre Impermeable",
-    "precio": "12,00 €",
-    "url": "https://www.amazon.es/dp/B0FSXZD3JR?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
-    "imagen": "https://m.media-amazon.com/images/I/41rX4wnfVOL._SL500_.jpg",
-    "categoria": "infantil",
-    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
-    "_cola_id": "0e126d3d-8d04-4ef6-b54a-fa7c5b1acd53",
-    "_fuente": "amazon_creators_api",
-    "_datos_actualizados": "2026-12-28T19:07:39.007561+00:00",
-    "_publicado_en": [
-      "telegram"
-    ]
-  },
-  {
     "asin": "B09V82MMSJ",
     "titulo": "Utopia Bedding Edredón Ligero 200 g/m²,135x200cm,Cama 80,Gris | Edredón Fresco y Transpirable De Que Transmite Ligereza, Ideal para Un Sueño Cómodo y Reparador En Noches Cálidas",
     "precio": "15,79 €",
@@ -265,5 +250,20 @@
     "_cola_id": "8987e2ef-2258-4a88-a3a6-df836b32d5fa",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-29T15:01:45.381696+00:00"
+  },
+  {
+    "asin": "B0FSXZD3JR",
+    "titulo": "DTKID Reloj Digital Niño 7 Colores LED 3ATM con Alarma | Fácil de Leer Reloj Infantil con Despertador,Cronómetro,Fecha,Reloj Deportivo al Aire Libre Impermeable",
+    "precio": "12,00 €",
+    "url": "https://www.amazon.es/dp/B0FSXZD3JR?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41rX4wnfVOL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "0e126d3d-8d04-4ef6-b54a-fa7c5b1acd53",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-28T19:07:39.007561+00:00",
+    "_publicado_en": [
+      "telegram"
+    ]
   }
 ]

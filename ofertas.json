@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B07SD174N8",
+    "titulo": "PUMA Zapatillas Anzarun Lite Unisex, Black-White, 44 EU | Exterior de malla fresco y plantilla SoftFoam+, comodidad ligera para cualquier ocasión",
+    "precio": "31,56 €",
+    "url": "https://www.amazon.es/dp/B07SD174N8?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31IoJ2sEYHL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-29T17:20:30.877077"
+  },
+  {
     "asin": "B0BQ2LPSQ3",
     "titulo": "Cecotec Aspirador sin Bolsas Potente de Trineo Conga Rockstar Multicyclonic. 800 W, Multiciclónico, Capacidad 2,5 L, Filtro de Alta Eficiencia, Tubo Telescópico Metálico, Accesorios",
     "precio": "49,99 €",
@@ -4692,14 +4702,5 @@
     "imagen": "https://m.media-amazon.com/images/I/71GIiHNFe5L._AC_SX679_.jpg",
     "categoria": "hogar",
     "fecha": "2026-11-01T14:06:19.225746"
-  },
-  {
-    "titulo": "Cecotec Limpiador Alfombras con Cable Conga Carpet&Spot Clean 7500 Ultra",
-    "precio": "149,90€",
-    "desc": "",
-    "url": "https://www.amazon.es/dp/B0HGMFQFF6?tag=lonecesitoya-21",
-    "categoria": "hogar",
-    "imagen": "https://m.media-amazon.com/images/I/71Ckj8ASy8L._AC_SX569_.jpg",
-    "fecha": "2026-11-01T10:20:02.023046"
   }
 ]

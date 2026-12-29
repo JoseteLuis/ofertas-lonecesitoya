@@ -565,6 +565,14 @@ def publicar_producto(
     print('[OK] ' + titulo[:60] + ' (' + ', '.join(canales_completados) + ')')
     return True
 
+def publicar_extra():
+    print('\n[' + datetime.now().strftime('%d/%m/%Y %H:%M') + '] Iniciando publicación extra...')
+    with bloqueo_publicaciones() as adquirido:
+        if not adquirido:
+            print('[INFO] Otra instancia está publicando; se omitió la publicación extra.')
+            return None
+        return publicacion_automatica(bloqueo_adquirido=True)
+
 def procesar_franja(horario):
     zona_horaria = pytz.timezone('Europe/Madrid')
     if len(horario) == 5:

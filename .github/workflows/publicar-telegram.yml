@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: '7,22,37,52 6-21 * * *'
   workflow_dispatch:
+    inputs:
+      publicar_ahora:
+        description: Publicar inmediatamente un producto de la cola
+        required: false
+        type: boolean
+        default: false
   workflow_run:
     workflows:
       - Buscar ofertas de Amazon
@@ -32,7 +38,7 @@ jobs:
           python-version: '3.12'
       - name: Instalar dependencias del programador
         run: python -m pip install requests schedule pytz
-      - name: Publicar si hay una franja pendiente
+      - name: Publicar si hay una franja pendiente o se solicita ahora
         run: python publicar_siguiente.py
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
@@ -42,3 +48,4 @@ jobs:
           META_INSTAGRAM_ACCOUNT_ID: ${{ secrets.META_INSTAGRAM_ACCOUNT_ID }}
           GITHUB_ACTIONS: 'true'
           GITHUB_TOKEN: ${{ github.token }}
+          PUBLICAR_AHORA: ${{ inputs.publicar_ahora }}

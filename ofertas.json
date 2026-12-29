@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B00R3Z49G6",
+    "titulo": "Amazon Basics Juego de Cuchillos de Cocina y Soporte (14 Piezas), Negro",
+    "precio": "",
+    "url": "https://www.amazon.es/dp/B00R3Z49G6?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41jCgZLFJGL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-29T10:29:31.307319"
+  },
+  {
     "asin": "B09B8X9RGM",
     "titulo": "Amazon Echo Dot (5.ª gen.), Antracita | Altavoz inteligente Bluetooth, Wifi, Con sonido más potente y de mayor amplitud, Con acceso anticipado a Alexa+",
     "precio": "",
@@ -4687,14 +4697,5 @@
     "categoria": "hogar",
     "imagen": "https://m.media-amazon.com/images/I/71lZF+ce2rL._AC_SX679_.jpg",
     "fecha": "2026-11-01T10:17:58.440000"
-  },
-  {
-    "titulo": "adidas Unisex Bolsa de Deporte Essentials",
-    "precio": "15,00€",
-    "desc": "",
-    "url": "https://www.amazon.es/dp/B0CZS3K762?tag=lonecesitoya-21",
-    "categoria": "deporte",
-    "imagen": "https://m.media-amazon.com/images/I/81EgNvexoOL._AC_SX679_.jpg",
-    "fecha": "2026-10-31T17:00:02.471500"
   }
 ]

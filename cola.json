@@ -190,5 +190,65 @@
     "_cola_id": "d07c101c-dcbd-4030-b2bf-dff1f03b910a",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-28T20:01:57.732205+00:00"
+  },
+  {
+    "asin": "B0DHZXJBDZ",
+    "titulo": "GUUMUXIN Reloj Infantil para Niños, 3ATM Impermeable, Correa Suave | Caja de Reloj Multicolor, Agujas Brillantes, Correa Suave, Fácil de Leer Y Aprender",
+    "precio": "14,52 €",
+    "url": "https://www.amazon.es/dp/B0DHZXJBDZ?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/413W4CkdczL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "cdaa548a-221f-4bb1-a4e4-f74f4d7f627b",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T03:43:13.124587+00:00"
+  },
+  {
+    "asin": "B09B2TH45G",
+    "titulo": "Amazon Echo Show 5 (última generación), Blanco | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
+    "precio": "64,99 €",
+    "url": "https://www.amazon.es/dp/B09B2TH45G?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31HQnzAwgeL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "334d9e49-bd9a-44cd-89bb-52d46a9636af",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T03:43:05.539517+00:00"
+  },
+  {
+    "asin": "B015OJSIOQ",
+    "titulo": "PUMA Unisex adulto Zapatillas Bajas, Multicolor Black White, 43 EU",
+    "precio": "27,90 €",
+    "url": "https://www.amazon.es/dp/B015OJSIOQ?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41TDZ2yLm5L._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "200974ec-8f90-4494-807d-9d891fed9445",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T03:43:10.874964+00:00"
+  },
+  {
+    "asin": "B0DJGCX6Q2",
+    "titulo": "Amazon Fire TV Stick HD (última generación) | Streaming en HD de alta velocidad, Configuración fácil, TV gratuita y en directo, Encuentra series más rápido con Alexa+",
+    "precio": "25,99 €",
+    "url": "https://www.amazon.es/dp/B0DJGCX6Q2?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "ea49d965-6caa-4de9-8e1f-c6f2d35a5ab6",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T03:43:03.547912+00:00"
+  },
+  {
+    "asin": "B0F4KFCNJ4",
+    "titulo": "Tommy Hilfiger Sudadera Hombre Archive con Cuello Redondo, Azul (Desert Sky), L",
+    "precio": "57,48 €",
+    "url": "https://www.amazon.es/dp/B0F4KFCNJ4?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41m1DelyeuL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "92efccd2-c446-45d7-8fbf-999ee6471876",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-29T03:43:08.279810+00:00"
   }
 ]

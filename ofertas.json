@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B0BQ2LPSQ3",
+    "titulo": "Cecotec Aspirador sin Bolsas Potente de Trineo Conga Rockstar Multicyclonic. 800 W, Multiciclónico, Capacidad 2,5 L, Filtro de Alta Eficiencia, Tubo Telescópico Metálico, Accesorios",
+    "precio": "49,99 €",
+    "url": "https://www.amazon.es/dp/B0BQ2LPSQ3?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41iaWoYQ-PL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-29T16:00:42.182064"
+  },
+  {
     "asin": "B0GV2229ZF",
     "titulo": "Amazon Kids Echo Dot (última generación), Pulpo | Alexa para niños, Con sonido espectacular, 1 año de Kids+ incluido, Control parental, Ayuda para dormir",
     "precio": "54,99 €",
@@ -4691,14 +4701,5 @@
     "categoria": "hogar",
     "imagen": "https://m.media-amazon.com/images/I/71Ckj8ASy8L._AC_SX569_.jpg",
     "fecha": "2026-11-01T10:20:02.023046"
-  },
-  {
-    "titulo": "Amazon Basics Perchas de Terciopelo para Trajes - Paquete de 30, Negro",
-    "precio": "9,96€",
-    "desc": "",
-    "url": "https://www.amazon.es/dp/B00FXNABPI?tag=lonecesitoya-21",
-    "categoria": "hogar",
-    "imagen": "https://m.media-amazon.com/images/I/71h-33vU5hL._AC_SX569_.jpg",
-    "fecha": "2026-11-01T10:18:13.199893"
   }
 ]

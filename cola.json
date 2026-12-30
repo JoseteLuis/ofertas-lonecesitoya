@@ -232,5 +232,65 @@
     "_cola_id": "e02944f3-5aed-4996-80f5-657773ae5fb1",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-30T06:29:37.620182+00:00"
+  },
+  {
+    "asin": "B0DKLDMHYB",
+    "titulo": "Amazon Echo Dot Max (última generación), Amatista | Altavoz con sonido envolvente, Controlador de hogar digital integrado, Con acceso anticipado a Alexa+",
+    "precio": "54,99 €",
+    "url": "https://www.amazon.es/dp/B0DKLDMHYB?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31JcS4N79lL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "8abb24d7-bf6b-4a83-bc13-8321572e9ca7",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T17:00:43.528199+00:00"
+  },
+  {
+    "asin": "B077MKSXDL",
+    "titulo": "PUMA Zapatillas ST Runner v2 Full L Unisex, White-White, 44 EU | Piel Suave y Suela de Goma Completa, con Clip en el talón para pisar con Estabilidad Cada día",
+    "precio": "32,00 €",
+    "url": "https://www.amazon.es/dp/B077MKSXDL?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/21qe9R0kyNL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "4fcc505d-1aef-47e6-ab1a-8524600c6f49",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T17:00:47.444135+00:00"
+  },
+  {
+    "asin": "B0F2WQPGK9",
+    "titulo": "Candy ProWash 500 BR 412BL8-S Lavadora 12 KG, 1400 RPM, Display Digital, Conectividad WIFI, 16 Ciclos, Inverter Speed Drive, Inicio Diferido 24H, Bloqueo Infantil, Detector KG, 72 DB, Blanco",
+    "precio": "313,74 €",
+    "url": "https://www.amazon.es/dp/B0F2WQPGK9?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31ocUjB8JnL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "5cceae70-f50e-45b6-9a69-dff2e8916333",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T17:00:49.263032+00:00"
+  },
+  {
+    "asin": "B09B2TH45G",
+    "titulo": "Amazon Echo Show 5 (última generación), Blanco | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
+    "precio": "64,99 €",
+    "url": "https://www.amazon.es/dp/B09B2TH45G?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31HQnzAwgeL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "733e3a91-f45f-413d-88b5-167ffb15e293",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T17:00:43.528507+00:00"
+  },
+  {
+    "asin": "B0CKW9RS93",
+    "titulo": "Lee Hombres Camiseta de Cuello Redondo Negro/Gris/Blanco Paquete de 3 XL",
+    "precio": "25,07 €",
+    "url": "https://www.amazon.es/dp/B0CKW9RS93?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31wtpLKWiUL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "9c9a376e-8e4a-494b-815f-8d5115e6c257",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T17:00:45.575796+00:00"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B09VY51P92",
+    "titulo": "DKNY Giants Pack Camisetas Hombre Manga Corta | Algodón 100% Transpirable |",
+    "precio": "",
+    "url": "https://www.amazon.es/dp/B09VY51P92?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31DGUuo+JML._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-30T11:40:59.669614"
+  },
+  {
     "asin": "B09B2R276Z",
     "titulo": "Amazon Echo Show 5 (última generación), Gris azulado | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
     "precio": "",
@@ -4703,14 +4713,5 @@
     "categoria": "hogar",
     "imagen": "https://m.media-amazon.com/images/I/61arBbp8xUL._AC_SX679_.jpg",
     "fecha": "2026-11-03T21:14:21.446415"
-  },
-  {
-    "titulo": "HOVVIDA Tira LED 10m, RGB Luces LED 10m, 150 LED, LED 10m, 30 LED/Metro",
-    "precio": "12,99€",
-    "desc": "",
-    "url": "https://link.amazon/B04ET9vQQ?tag=lonecesitoya-21",
-    "categoria": "hogar",
-    "imagen": "https://m.media-amazon.com/images/I/81KSNTsjfiL._AC_SX679_.jpg",
-    "fecha": "2026-11-03T21:14:03.281186"
   }
 ]

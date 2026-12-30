@@ -289,5 +289,65 @@
     "_cola_id": "11f9b134-5b2b-443f-9b5d-ef4c80b68574",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-29T21:50:37.115710+00:00"
+  },
+  {
+    "asin": "B08SHBBTFN",
+    "titulo": "PUMA Hombre Ess Logo Tee Camiseta, Gray, M",
+    "precio": "14,95 €",
+    "url": "https://www.amazon.es/dp/B08SHBBTFN?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41cinMQWXdL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "03f64170-90d4-4685-9c55-23f5bc5c1628",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T06:29:33.859490+00:00"
+  },
+  {
+    "asin": "B077MFTZB7",
+    "titulo": "PUMA Smash V2 L, Zapatillas de Deporte Unisex Adulto, Puma White-Puma White, 40.5 EU",
+    "precio": "27,78 €",
+    "url": "https://www.amazon.es/dp/B077MFTZB7?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41BoZCoUxPL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "94c4a356-0d0f-49b5-b44e-0f7dc40d7089",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T06:29:35.830749+00:00"
+  },
+  {
+    "asin": "8427053738",
+    "titulo": "La oferta final: 3 (BestiesBooks)",
+    "precio": "18,90 €",
+    "url": "https://www.amazon.es/dp/8427053738?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41DyH+eSYtL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "e02944f3-5aed-4996-80f5-657773ae5fb1",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T06:29:37.620182+00:00"
+  },
+  {
+    "asin": "B0C2RSJHS6",
+    "titulo": "Amazon Echo Spot, Azul | Despertador inteligente, Sonido de calidad, Con acceso anticipado a Alexa+",
+    "precio": "44,99 €",
+    "url": "https://www.amazon.es/dp/B0C2RSJHS6?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31fjArYSX4L._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "e522ceb8-1b08-4cf2-bd22-5a146e28d2b2",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T06:29:31.904787+00:00"
+  },
+  {
+    "asin": "B0DKLFHZDH",
+    "titulo": "Amazon Echo Dot Max (última generación), Grafito | Altavoz con sonido envolvente, Controlador de hogar digital integrado, Con acceso anticipado a Alexa+",
+    "precio": "54,99 €",
+    "url": "https://www.amazon.es/dp/B0DKLFHZDH?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/315gy0GawAL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "c3849b2d-985d-4d1f-bd7d-d4fdf9bab7e0",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-30T06:29:29.838979+00:00"
   }
 ]

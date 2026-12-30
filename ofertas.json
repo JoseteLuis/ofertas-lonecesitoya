@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B015OJSIOQ",
+    "titulo": "PUMA Unisex adulto Zapatillas Bajas, Multicolor Black White, 43 EU",
+    "precio": "",
+    "url": "https://www.amazon.es/dp/B015OJSIOQ?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41TDZ2yLm5L._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2026-12-30T14:06:38.385152"
+  },
+  {
     "asin": "B0DHZXJBDZ",
     "titulo": "GUUMUXIN Reloj Infantil para Niños, 3ATM Impermeable, Correa Suave | Caja de Reloj Multicolor, Agujas Brillantes, Correa Suave, Fácil de Leer Y Aprender",
     "precio": "",
@@ -4705,14 +4715,5 @@
     "categoria": "hogar",
     "imagen": "https://m.media-amazon.com/images/I/61OW5DKhrvL._AC_SX569_.jpg",
     "fecha": "2026-11-03T21:14:55.172538"
-  },
-  {
-    "titulo": "Auriculares Inalámbricos Bluetooth, Auriculares Bluetooth 5.3, HiFi Estéreo",
-    "precio": "23,46€",
-    "desc": "",
-    "url": "https://link.amazon/B0aQEW6R5?tag=lonecesitoya-21",
-    "categoria": "tecnologia",
-    "imagen": "https://m.media-amazon.com/images/I/71vfIyTVo5L._AC_SX679_.jpg",
-    "fecha": "2026-11-03T21:14:39.892993"
   }
 ]

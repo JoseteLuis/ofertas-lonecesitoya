@@ -1,22 +1,5 @@
 [
   {
-    "asin": "B015OJSIOQ",
-    "titulo": "PUMA Unisex adulto Zapatillas Bajas, Multicolor Black White, 43 EU",
-    "precio": "27,90 €",
-    "url": "https://www.amazon.es/dp/B015OJSIOQ?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
-    "imagen": "https://m.media-amazon.com/images/I/41TDZ2yLm5L._SL500_.jpg",
-    "categoria": "deporte",
-    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
-    "_cola_id": "200974ec-8f90-4494-807d-9d891fed9445",
-    "_fuente": "amazon_creators_api",
-    "_datos_actualizados": "2026-12-29T03:43:10.874964+00:00",
-    "_publicado_en": [
-      "telegram",
-      "facebook",
-      "instagram"
-    ]
-  },
-  {
     "asin": "B0DJGCX6Q2",
     "titulo": "Amazon Fire TV Stick HD (última generación) | Streaming en HD de alta velocidad, Configuración fácil, TV gratuita y en directo, Encuentra series más rápido con Alexa+",
     "precio": "25,99 €",

@@ -202,5 +202,65 @@
     "_cola_id": "df445f38-e8f5-439e-91dd-956305997d8c",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-31T17:13:47.835342+00:00"
+  },
+  {
+    "asin": "B079J5DBY6",
+    "titulo": "Tefal Daily Cook - Sartén 20 cm, Acero inoxidable | Sartén de 20 cm, Mango ergonómico, Revestimiento antiadherente, Apto inducción, Thermo-Signal, Cocción uniforme",
+    "precio": "16,99 €",
+    "url": "https://www.amazon.es/dp/B079J5DBY6?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31599PaJIXL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "680cd101-45f0-4271-9331-f79b5378a9cc",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T23:37:58.228504+00:00"
+  },
+  {
+    "asin": "B0D8QNG4M3",
+    "titulo": "DTKID Reloj Infantil 3ATM, Lila, Correa de Silicona | Impermeable, Correa de Silicona, Esfera Luminosa, Reloj Simulado Adecuado para Deportes al Aire Libre y Aprendizaje",
+    "precio": "11,80 €",
+    "url": "https://www.amazon.es/dp/B0D8QNG4M3?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/414GgrbFXzL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "990a8318-be02-4ee2-9d66-60bb64b6aebf",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T23:38:03.745659+00:00"
+  },
+  {
+    "asin": "B0CKW9RS93",
+    "titulo": "Lee Hombres Camiseta de Cuello Redondo Negro/Gris/Blanco Paquete de 3 XL",
+    "precio": "25,03 €",
+    "url": "https://www.amazon.es/dp/B0CKW9RS93?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31wtpLKWiUL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "f596f47a-ee24-41bf-adb6-066da83bf7f8",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T23:38:00.157446+00:00"
+  },
+  {
+    "asin": "B077MLYRSB",
+    "titulo": "PUMA Smash V2 L, Zapatillas de Deporte Unisex Adulto, Puma Black-Puma White, 40.5 EU",
+    "precio": "20,83 €",
+    "url": "https://www.amazon.es/dp/B077MLYRSB?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31YqgZbWBjL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "24316a0b-9e6a-4f03-b0af-6175f942b8e1",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T23:38:02.008331+00:00"
+  },
+  {
+    "asin": "B0C2RSJHS6",
+    "titulo": "Amazon Echo Spot, Azul | Despertador inteligente, Sonido de calidad, Con acceso anticipado a Alexa+",
+    "precio": "44,99 €",
+    "url": "https://www.amazon.es/dp/B0C2RSJHS6?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31fjArYSX4L._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "0cedfbf2-fe0d-4f1f-b0f5-7d5ee7c0b84d",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T23:37:58.226908+00:00"
   }
 ]

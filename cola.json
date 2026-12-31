@@ -181,5 +181,41 @@
     "_cola_id": "a911d8b3-dbfb-4144-ba0b-efa5b6dbf980",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2026-12-31T13:28:36.681440+00:00"
+  },
+  {
+    "asin": "0241420563",
+    "titulo": "Moda. Historia y estilos (Enciclopedia visual)",
+    "precio": "33,25 €",
+    "url": "https://www.amazon.es/dp/0241420563?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31OHn+MCF4L._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "c4c396a4-bf16-491b-9fde-d28176db1d3b",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T14:10:07.136224+00:00"
+  },
+  {
+    "asin": "B0HDZ1LBCH",
+    "titulo": "Reloj Inteligente Niño, 4G Smartwatch con Videollamadas, Chat de Voz, GPS | 1.75\" Smartwatch Niño con Ilamadas, Linterna, Despertador, Podómetro, Calculadora, Modo Escuela, Batería Grande de 800 mAh",
+    "precio": "48,86 €",
+    "url": "https://www.amazon.es/dp/B0HDZ1LBCH?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41DUQvktbhL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "1a846d1f-5e06-4a31-a3fa-75389bc725c1",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T14:10:07.138499+00:00"
+  },
+  {
+    "asin": "8419220698",
+    "titulo": "La moda ilustrada. 50 grandes artistas de la ilustración de moda contemporánea",
+    "precio": "28,45 €",
+    "url": "https://www.amazon.es/dp/8419220698?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41WMAhaXp7L._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "8b28a1eb-1496-4800-8d1e-ebb2035fde67",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2026-12-31T14:10:07.136596+00:00"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "asin": "B09169KF23",
+    "titulo": "Puma Hombre Shirt, Peacoat-Puma White, M",
+    "precio": "",
+    "url": "https://www.amazon.es/dp/B09169KF23?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41Y74gq7H3L._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2027-01-01T07:42:06.206462"
+  },
+  {
     "asin": "B0C39Z6L8V",
     "titulo": "DTKID Reloj Infantil 3ATM con Correa de Silicona | Impermeable, Correa de Silicona, Esfera Luminosa, Reloj Simulado Adecuado para Deportes al Aire Libre y Aprendizaje",
     "precio": "",
@@ -4722,14 +4732,5 @@
     "categoria": "tecnologia",
     "imagen": "https://m.media-amazon.com/images/I/71i1WPWsmaL._AC_SX522_.jpg",
     "fecha": "2026-11-05T14:57:33.977667"
-  },
-  {
-    "titulo": "Auriculares de Conducción Ósea Auriculares Oreja Abierta Inalámbricos",
-    "precio": "36,99€",
-    "desc": "Diseño de conducción ósea abierta: estos auriculares con sonido óseo se diferencian claramente de los auriculares intraurales convencionales. En lugar de bloquear el canal auditivo, transmiten las vibraciones del sonido directamente a la cóclea para mantener una calidad de sonido estable y clara. El diseño de auriculares abiertos te ayuda a percibir el ruido ambiental mientras escuchas música, ideal para la vida cotidiana, deportes y actividades al aire libre donde la seguridad y la comodidad son primordiales.\nCómodo de llevar: los auriculares Bluetooth con sonido de hueso pesan solo 29 g y cuentan con una diadema elástica y ergonómica para un ajuste seguro. El diseño abierto de oreja abierta se adapta a diferentes formas de cabeza y proporciona una comodidad duradera. Incluso cuando llevas gafas o cascos, el asiento se mantiene estable y cómodo, sin sensación de presión ni interferencias mutuas, ideal para deportes y uso diario.\nBluetooth 6.0 con modo de juego: este auricular de conducción ósea está equipado con un chip Bluetooth 6.0 avanzado y proporciona una conexión rápida y estable con baja latencia. Dos modos de escucha para diferentes necesidades: el modo Bluetooth 6.0 es adecuado para música y llamadas telefónicas con una calidad de sonido clara y estable, mientras que el modo de juego reduce la latencia y permite una sincronización de imagen de sonido precisa para una experiencia de juego más fluida.\nBatería de larga duración para todo el día: los auriculares deportivos con Bluetooth abierto ofrecen hasta 12 horas de reproducción de música continua después de solo 2 horas de carga, ideal para deportes, desplazamientos, trabajo o tiempo libre. Con la potencia de la batería confiable, puedes disfrutar de tu música o llamadas sin preocupaciones, ya sea corriendo, ciclismo o de viaje. La pantalla LED muestra el nivel de batería restante, por lo que siempre podrás realizar un seguimiento de la batería.",
-    "url": "https://link.amazon/B0gi960gV?tag=lonecesitoya-21",
-    "categoria": "tecnologia",
-    "imagen": "https://m.media-amazon.com/images/I/51mgaIpoQbL._AC_SX679_.jpg",
-    "fecha": "2026-11-05T14:57:17.200293"
   }
 ]

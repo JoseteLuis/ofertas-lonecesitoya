@@ -1,5 +1,15 @@
 [
   {
+    "asin": "8427053738",
+    "titulo": "La oferta final: 3 (BestiesBooks)",
+    "precio": "",
+    "url": "https://www.amazon.es/dp/8427053738?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41DyH+eSYtL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2027-01-01T14:40:57.546533"
+  },
+  {
     "asin": "B077MFTZB7",
     "titulo": "PUMA Smash V2 L, Zapatillas de Deporte Unisex Adulto, Puma White-Puma White, 40.5 EU",
     "precio": "",
@@ -4726,14 +4736,5 @@
     "categoria": "tecnologia",
     "imagen": "https://m.media-amazon.com/images/I/61GvaLbXyxL._AC_SX679_.jpg",
     "fecha": "2026-11-05T20:49:39.113066"
-  },
-  {
-    "titulo": "HP DeskJet 2920, Impresora Multifunción de Inyección de Tinta a Color",
-    "precio": "46,90€",
-    "desc": "FUNCIONALIDAD: Ejecuta fácilmente tareas de impresión, copia y escaneado con esta impresora multifunción inalámbrica, compacta e intuitiva, diseñada para las necesidades de impresión del hogar\nCONECTIVIDAD: Imprime desde el ordenador, smartphone o tablet mediante la aplicación HP, con conexión inalámbrica Wi-Fi de doble banda, Wi-Fi Direct, Apple AirPrint y Mopria. También dispone de conexión USB 2.0. El cable USB no está incluido\nIMPRESIÓN: Imprime a velocidades de hasta 7,5 ppm en blanco y negro y 5,5 ppm en color. Compatible con papel A4, A5, A6, sobres y papel fotográfico\nCARTUCHOS HP 308: Compatible con cartuchos de tinta originales HP 308 negro, HP 308 tricolor y HP 308e EvoMore negro para obtener impresiones fiables y de alta calidad",
-    "url": "https://link.amazon/B0envA0ai?tag=lonecesitoya-21",
-    "categoria": "tecnologia",
-    "imagen": "https://m.media-amazon.com/images/I/41onQgu-7NL._AC_SX679_.jpg",
-    "fecha": "2026-11-05T20:49:20.481479"
   }
 ]

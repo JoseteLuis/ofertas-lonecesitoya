@@ -310,5 +310,65 @@
     "_cola_id": "645569fc-fc9e-47c8-abcf-8e2287b15b4d",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2027-01-01T16:22:45.929742+00:00"
+  },
+  {
+    "asin": "B0C59CSYCM",
+    "titulo": "adidas Mujer Vl Court 3.0 Shoes, Ftwr White/Core Black/Grey One, 37 1/3 EU",
+    "precio": "43,49 €",
+    "url": "https://www.amazon.es/dp/B0C59CSYCM?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31t4oXN2S9L._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "93a804f4-e0c3-4406-93e8-d8ed44f3d7b1",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T17:26:29.950332+00:00"
+  },
+  {
+    "asin": "B0DKLDMHYB",
+    "titulo": "Amazon Echo Dot Max (última generación), Amatista | Altavoz con sonido envolvente, Controlador de hogar digital integrado, Con acceso anticipado a Alexa+",
+    "precio": "54,99 €",
+    "url": "https://www.amazon.es/dp/B0DKLDMHYB?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31JcS4N79lL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "4fb45746-aaf0-497f-829a-5ca92b938841",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T17:26:28.097080+00:00"
+  },
+  {
+    "asin": "B0FPXDTL1Y",
+    "titulo": "LEGO Creator 3 en 1 Tortuga con Flor de Nenúfar 31377 | Juguetes para niños de 7+ años, Figura de Animal transformable en Rana o camaleón, Regalo de cumpleaños, 124 Piezas",
+    "precio": "9,99 €",
+    "url": "https://www.amazon.es/dp/B0FPXDTL1Y?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/51kQsfVe9jL._SL500_.jpg",
+    "categoria": "infantil",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "b839f434-418a-44d5-985c-9b7f9fd8944e",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T17:26:33.876847+00:00"
+  },
+  {
+    "asin": "B0CKJM9XPY",
+    "titulo": "PUMA St Runner V4 L, Zapatillas Unisex Adulto, Puma White Puma Black Puma White, 46 EU",
+    "precio": "36,00 €",
+    "url": "https://www.amazon.es/dp/B0CKJM9XPY?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/21S9RWvqEoL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "8bb40ff6-9209-4282-a2c2-0ad7d98cb99b",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T17:26:31.765542+00:00"
+  },
+  {
+    "asin": "B09B2TH45G",
+    "titulo": "Amazon Echo Show 5 (última generación), Blanco | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
+    "precio": "64,99 €",
+    "url": "https://www.amazon.es/dp/B09B2TH45G?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31HQnzAwgeL._SL500_.jpg",
+    "categoria": "tecnologia",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "7cc88e70-d609-4e1e-9e5c-35fea716a80e",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T17:26:28.098006+00:00"
   }
 ]

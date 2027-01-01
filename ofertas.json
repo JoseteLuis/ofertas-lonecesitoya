@@ -1,5 +1,15 @@
 [
   {
+    "asin": "0241420563",
+    "titulo": "Moda. Historia y estilos (Enciclopedia visual)",
+    "precio": "",
+    "url": "https://www.amazon.es/dp/0241420563?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31OHn+MCF4L._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "fecha": "2027-01-01T17:27:12.487346"
+  },
+  {
     "asin": "B0GTQFX2J4",
     "titulo": "Lehoo Castle Juguete de Comida, Hamburguesería, Utensilios de Cocina | Accesorios Cocina Infantil, Juego de rol Restaurante de Comida Rápida con Menú y Moneda Virtual, Regalos Niñas Niños 3-5",
     "precio": "",
@@ -4730,14 +4740,5 @@
     "categoria": "hogar",
     "imagen": "https://m.media-amazon.com/images/I/81f2USlBePL._AC_SX679_.jpg",
     "fecha": "2026-11-06T21:01:39.274230"
-  },
-  {
-    "titulo": "Finish Ultimate Plus Infinity Shine Pastillas lavavajillas - 73 cápsulas",
-    "precio": "14,23€",
-    "desc": "LIMPIEZA INTENSIVA A LA PRIMERA: pastillas para el lavavajillas con tecnología Cyclesync que libera el ingrediente adecuado para actuar en el momento oportuno\nELIMINA RESTOS REQUEMADOS: su química es eficaz incluso contra restos quemados de comida, sin necesidad de prelavar, y realizando 4 acciones a lo largo del ciclo de lavado\nBRILLO DE DIAMANTE: mantiene el brillo de la cristalería y vajilla lavado tras lavado\nCUIDA Y PROTEGE: gracias a su escudo protector, cuida tu cristalería y cubiertos",
-    "url": "https://link.amazon/B0j61BqD6?tag=lonecesitoya-21",
-    "categoria": "hogar",
-    "imagen": "https://m.media-amazon.com/images/I/81fXzmxKYnL._AC_SX679_.jpg",
-    "fecha": "2026-11-06T21:00:59.288974"
   }
 ]

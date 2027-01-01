@@ -250,5 +250,65 @@
     "_cola_id": "052d59e4-a194-4947-8308-44dd54f5d719",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2027-01-01T13:49:02.304901+00:00"
+  },
+  {
+    "asin": "B0D8VHCSHV",
+    "titulo": "Ropa Interior Térmica Hombre Invierno Tejido Cálido y Transpirable XL | Conjunto Térmico con Camiseta de Manga Larga y Pantalones Térmicos Alta Elasticidad y Corte Ajustado Ideal para Esquí Fitness",
+    "precio": "18,99 €",
+    "url": "https://www.amazon.es/dp/B0D8VHCSHV?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31npuGFXheL._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "1e0cb808-32c3-4253-bdf2-175ea74c544a",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T16:22:45.927690+00:00"
+  },
+  {
+    "asin": "B07T2J9KY7",
+    "titulo": "Jack & Jones Trunks 7-Pack Trunks Black s Black S | algodón, corte ajustado, estampado, secado rápido, sin botones, estilo informal, ideal para básicos",
+    "precio": "28,60 €",
+    "url": "https://www.amazon.es/dp/B07T2J9KY7?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "55409394-70b9-45d8-baf0-6416121c653e",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T16:22:45.928596+00:00"
+  },
+  {
+    "asin": "B07P2D25CW",
+    "titulo": "SINOPHANT Mallas Deporte Mujer de Cintura Alta, Leggins de Control de Abdomen Opacas, Elásticas, Leggings Mujer Vestir, Suaves como la Mantequilla S-M 1 Piezas Negro",
+    "precio": "7,29 €",
+    "url": "https://www.amazon.es/dp/B07P2D25CW?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/315eAXVtnxS._SL500_.jpg",
+    "categoria": "deporte",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "bdf4cbd5-1ca5-4dc6-920a-af489088bdfa",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T16:22:45.928162+00:00"
+  },
+  {
+    "asin": "B0876QVVXD",
+    "titulo": "Under Armour Hombre UA Knit Track Suit Shirt | fácil de limpiar | secado rápido | regulador de la humedad | Elástico | Logotipo aplicado | Cintura acanalada",
+    "precio": "49,95 €",
+    "url": "https://www.amazon.es/dp/B0876QVVXD?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/31QU0-HuQbL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "d2e771a4-52d0-4e9b-bf01-719548b2b0bb",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T16:22:45.929058+00:00"
+  },
+  {
+    "asin": "B001UJGVRQ",
+    "titulo": "Calvin Klein Calzoncillos bóxer Hombre Pack de 3 Trunks Ropa Interior, Multicolor (Black/White/Grey Heather), XL",
+    "precio": "27,96 €",
+    "url": "https://www.amazon.es/dp/B001UJGVRQ?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41c2SJGQQiL._SL500_.jpg",
+    "categoria": "moda",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "645569fc-fc9e-47c8-abcf-8e2287b15b4d",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T16:22:45.929742+00:00"
   }
 ]

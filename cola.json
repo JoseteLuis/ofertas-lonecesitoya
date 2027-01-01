@@ -1,22 +1,5 @@
 [
   {
-    "asin": "B08SHBBTFN",
-    "titulo": "PUMA Hombre Ess Logo Tee Camiseta, Gray, M",
-    "precio": "14,95 €",
-    "url": "https://www.amazon.es/dp/B08SHBBTFN?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
-    "imagen": "https://m.media-amazon.com/images/I/41cinMQWXdL._SL500_.jpg",
-    "categoria": "moda",
-    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
-    "_cola_id": "03f64170-90d4-4685-9c55-23f5bc5c1628",
-    "_fuente": "amazon_creators_api",
-    "_datos_actualizados": "2026-12-30T06:29:33.859490+00:00",
-    "_publicado_en": [
-      "telegram",
-      "facebook",
-      "instagram"
-    ]
-  },
-  {
     "asin": "B077MFTZB7",
     "titulo": "PUMA Smash V2 L, Zapatillas de Deporte Unisex Adulto, Puma White-Puma White, 40.5 EU",
     "precio": "27,78 €",

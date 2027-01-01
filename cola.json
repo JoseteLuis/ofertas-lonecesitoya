@@ -9,7 +9,10 @@
     "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
     "_cola_id": "e02944f3-5aed-4996-80f5-657773ae5fb1",
     "_fuente": "amazon_creators_api",
-    "_datos_actualizados": "2026-12-30T06:29:37.620182+00:00"
+    "_datos_actualizados": "2026-12-30T06:29:37.620182+00:00",
+    "_publicado_en": [
+      "telegram"
+    ]
   },
   {
     "asin": "B0FT3JCSTZ",

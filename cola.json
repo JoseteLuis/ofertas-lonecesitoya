@@ -274,5 +274,41 @@
     "_cola_id": "3268ede1-fdfc-4d3f-a5d3-8158dd74f1f1",
     "_fuente": "amazon_creators_api",
     "_datos_actualizados": "2027-01-01T06:56:19.906768+00:00"
+  },
+  {
+    "asin": "8491641769",
+    "titulo": "Reyes de España (Historia)",
+    "precio": "24,60 €",
+    "url": "https://www.amazon.es/dp/8491641769?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/51GTVT2VA0L._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "3c430b93-0c4c-46c2-86cb-dd99ac87b42a",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T13:49:02.304271+00:00"
+  },
+  {
+    "asin": "B0DQ7M49KW",
+    "titulo": "Alchemised English Edition: The global fantasy sensation with sprayed edges",
+    "precio": "25,89 €",
+    "url": "https://www.amazon.es/dp/B0DQ7M49KW?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/51fPFcQ0hvL._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "7f54012e-22ba-465d-911a-03dcf8e2a87f",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T13:49:02.304580+00:00"
+  },
+  {
+    "asin": "1529999758",
+    "titulo": "Under the Iron Sky: The unmissable dark fantasy romance for 2026, the addictive start of a major new romantasy series",
+    "precio": "31,58 €",
+    "url": "https://www.amazon.es/dp/1529999758?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
+    "imagen": "https://m.media-amazon.com/images/I/41LRKHSpA+L._SL500_.jpg",
+    "categoria": "hogar",
+    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+    "_cola_id": "052d59e4-a194-4947-8308-44dd54f5d719",
+    "_fuente": "amazon_creators_api",
+    "_datos_actualizados": "2027-01-01T13:49:02.304901+00:00"
   }
 ]

@@ -1,22 +1,5 @@
 [
   {
-    "asin": "B0916KMKLC",
-    "titulo": "Levi's The Perfect Tee , Large Batwing Logo, Camiseta, Mujer, Logo Starstruck Heather Grey, S",
-    "precio": "8,95 €",
-    "url": "https://www.amazon.es/dp/B0916KMKLC?tag=lonecesitoya-21&linkCode=osi&th=1&psc=1&language=es_ES",
-    "imagen": "https://m.media-amazon.com/images/I/41MMCr2-WcL._SL500_.jpg",
-    "categoria": "moda",
-    "desc": "Como asociado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
-    "_cola_id": "df445f38-e8f5-439e-91dd-956305997d8c",
-    "_fuente": "amazon_creators_api",
-    "_datos_actualizados": "2026-12-31T17:13:47.835342+00:00",
-    "_publicado_en": [
-      "telegram",
-      "facebook",
-      "instagram"
-    ]
-  },
-  {
     "asin": "B079J5DBY6",
     "titulo": "Tefal Daily Cook - Sartén 20 cm, Acero inoxidable | Sartén de 20 cm, Mango ergonómico, Revestimiento antiadherente, Apto inducción, Thermo-Signal, Cocción uniforme",
     "precio": "16,99 €",
